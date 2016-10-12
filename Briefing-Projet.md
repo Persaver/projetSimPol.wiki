@@ -52,7 +52,7 @@ Il y a des possibilités d'actions et des informations.
 * Ecole: Augmente les chances d'avoir des contre-manifestants favorable au pouvoir
 * Police: Facilite les actions illégales (espionnage, corruption, détournement de fonds...)
 * Banque: Facilite la falsification des comptes
-* Hopîtaux: Affaibli les partis opposants
+* Hôpitaux: Affaibli les partis opposants
 * Recherche: Exclusivité du pouvoir sur les recherches
 * Sport: Faire gagner l'équipe choisie
 * Communication: Propagande
