@@ -1,0 +1,12 @@
+Jeu en solo dans un premier temps.
+Le tutoriel du jeu: être responsable du quartier. Mission=> établir x bâtiments afin de voir les différentes fenêtres de gestion.
+
+Il y a plusieurs thème de fenêtres de gestion:
+* éducation
+* sécurité
+* budget
+* santé
+* recherche
+* culture
+* infrastructures (eau, gaz, électricité..)
+* politique (liens avec autres villes, régions, pays...)
