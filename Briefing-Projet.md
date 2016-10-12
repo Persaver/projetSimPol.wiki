@@ -15,3 +15,5 @@ Fonctionnalités des fenêtres de gestion:
 * Augmenter budget
 * Diminuer budget
 * Pour chaque domaine, définir à quoi correspond le domaine. 
+
+Il est nécessaire d'afficher une description pour chaque thème de gestion.
