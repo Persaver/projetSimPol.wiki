@@ -26,12 +26,11 @@ En mode carte un clique droit sur un batîment affiche une fênetre relative à 
 Il y a des possibilités d'actions et des informations.
 
 ## Au clic sur les bâtiments
-
 ### Actions
 * Augmenter le budget
 * Diminuer le budget
 * Espionner
-
+* + évolutions à venir
 ### Informations
 * Ressenti des utilisateurs
 * Ressenti du personnel
