@@ -40,10 +40,11 @@ Il y a des possibilités d'actions et des informations.
 * Ressenti du personnel
 * Sécurité de l'infrastructure
 * Etat de l'infrastructure
+* Etat d'une éventuelle animation pour les bâtiments de type culturel ou sportif
 
 
 ## Règles
-#Economie
+###Economie
 * Le budget général peut être en négatif. En fonction de la gravité de la situation il reçoit des avertissement ou est placé sous tutelle.
 * En plus du budget général, le joueur dispose de son propre fond personnel. Il a tous les droit dessus. Il lui permet de financer ses biens persos et actions illégales.
 * Quand le budget général est positif, le joueur reçoit des demandes plus fortes de sa population et de l'état.
@@ -59,17 +60,43 @@ Il y a des possibilités d'actions et des informations.
 * Politique: Monter en grande
 * Infrastructures: permet le sabotage
 
+## Avantages amenés par l'espionnage
+* Donner des informations sur l'établissement et le chef de l'établissement
+* Si des points faibles sont trouvés sur le chef d'établissement, cela permet la compromission
+* Si des points sont trouvés sur des activités, cela facilité la corruption
+
 ##Villes
-#Population
+###Population
 *A chaque début de partie, la population est fixée à 200 habitants.
 *Flux entrants dans la population:
 **immigrations=> directement lié à l'attrait de la ville
 **naissance, lié à la population
 *Flux sortants:
 **Décès
-**emmigrations=>si désintérêt pour la ville
+**Emmigrations=>si désintérêt pour la ville
+
+*Actions possible de la population
+** Demande de bâtiments, de service 
+***Pour répondre aux demandes de bâtiments, le joueur ne va pas cliquer sur "ok" ou "refus" mais va construire le batiment.
+** Demandes d'animations sportives et culturelles
+***Le joueur répond en fonction des infos communiquées (prix, lieux, durée...) par oui ou non.
+** Manifestations de révolte
+***Le joueur peut ignorer, réprimer, accepter une déléguation.
+****Si déléguation, le joueur s'engage à répondre aux demandes.
+** Actions terroristes
 
 
+##Conséquences de mauvaise gestion 
+* éducation:
+* sécurité:
+* santé:
+* recherche:
+* sport:
+* culture
+* communication:
+* infrastructures (eau, gaz, électricité..):
+* politique (liens avec autres villes, régions, pays...):
+* budget de l'état:
 
 
 
