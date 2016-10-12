@@ -10,3 +10,8 @@ Il y a plusieurs thème de fenêtres de gestion:
 * culture
 * infrastructures (eau, gaz, électricité..)
 * politique (liens avec autres villes, régions, pays...)
+
+Fonctionnalités des fenêtres de gestion:
+* Augmenter budget
+* Diminuer budget
+* Pour chaque domaine, définir à quoi correspond le domaine. 
