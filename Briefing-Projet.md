@@ -21,3 +21,6 @@ Fonctionnalités des fenêtres de gestion:
 
 Il est nécessaire d'afficher une description pour chaque thème de gestion.
 
+En mode carte un clique droit sur un batîment permet plusieurs actions génériques:
+* Augmenter le budget
+* Diminuer le budget
