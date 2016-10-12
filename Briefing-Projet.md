@@ -17,7 +17,7 @@ Dans chaque fenêtre de gestion le joueur définit son budget alloué.
 
 Fonctionnalités des fenêtres de gestion:
 * Augmenter budget
-L'augmention du budget influe sur tous les bâtiments du domaine. 
+L'augmentation du budget influe sur tous les bâtiments du domaine. 
 * Diminuer budget
 La baisse du budget influe sur tous les bâtiments du domaine. 
 Attention il est possible de modifier le budget d'un bâtiment en particulier. En conséquence les budgets alloués aux autres bâtiments du domaine baissent ou augmentent.
@@ -58,6 +58,16 @@ Il y a des possibilités d'actions et des informations.
 * Communication: Propagande
 * Politique: Monter en grande
 * Infrastructures: permet le sabotage
+
+##Villes
+#Population
+*A chaque début de partie, la population est fixée à 200 habitants.
+*Flux entrants dans la population:
+**immigrations=> directement lié à l'attrait de la ville
+**naissance, lié à la population
+*Flux sortants:
+**Décès
+**emmigrations=>si désintérêt pour la ville
 
 
 
