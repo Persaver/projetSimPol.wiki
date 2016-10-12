@@ -4,12 +4,15 @@ Le tutoriel du jeu: être responsable du quartier. Mission=> établir x bâtimen
 Il y a plusieurs thème de fenêtres de gestion:
 * éducation
 * sécurité
-* budget
 * santé
 * recherche
+* sport
 * culture
 * infrastructures (eau, gaz, électricité..)
 * politique (liens avec autres villes, régions, pays...)
+* budget de l'état
+
+Dans chaque fenêtre de gestion le joueur définit son budget alloué.
 
 Fonctionnalités des fenêtres de gestion:
 * Augmenter budget
@@ -17,3 +20,4 @@ Fonctionnalités des fenêtres de gestion:
 * Pour chaque domaine, définir à quoi correspond le domaine. 
 
 Il est nécessaire d'afficher une description pour chaque thème de gestion.
+
