@@ -8,6 +8,7 @@ Il y a plusieurs thème de fenêtres de gestion:
 * recherche
 * sport
 * culture
+* communication
 * infrastructures (eau, gaz, électricité..)
 * politique (liens avec autres villes, régions, pays...)
 * budget de l'état
@@ -24,3 +25,5 @@ Il est nécessaire d'afficher une description pour chaque thème de gestion.
 En mode carte un clique droit sur un batîment permet plusieurs actions génériques:
 * Augmenter le budget
 * Diminuer le budget
+* Obtenir le ressenti des utilisateurs
+* Espionner
