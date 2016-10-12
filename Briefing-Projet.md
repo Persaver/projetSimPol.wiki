@@ -22,8 +22,19 @@ Fonctionnalités des fenêtres de gestion:
 
 Il est nécessaire d'afficher une description pour chaque thème de gestion.
 
-En mode carte un clique droit sur un batîment permet plusieurs actions génériques:
+En mode carte un clique droit sur un batîment affiche une fênetre relative à ce dernier.
+Il y a des possibilités d'actions et des informations.
+## Actions
 * Augmenter le budget
 * Diminuer le budget
-* Obtenir le ressenti des utilisateurs
 * Espionner
+
+## Informations
+* Ressenti des utilisateurs
+* Ressenti du personnel
+* Sécurité de l'infrastructure
+* Etat de l'infrastructure
+
+
+
+
